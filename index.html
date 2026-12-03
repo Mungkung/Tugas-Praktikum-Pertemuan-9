@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio pribadi Harun, Front-End Developer dan UI Designer.">
+    <title>Harun | Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: "#111827",
+                        mint: "#6EE7B7"
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-stone-50 text-slate-800 antialiased">
+    <header class="sticky top-0 z-50 border-b border-slate-100 bg-white">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4" aria-label="Navigasi utama">
+            <a href="#home" class="rounded text-xl font-extrabold tracking-tight text-midnight focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                harun<span class="text-emerald-500">.</span>
+            </a>
+
+            <button id="menu-button" class="rounded-lg p-2 text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-400 md:hidden"
+                type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <div class="hidden items-center gap-8 md:flex">
+                <a class="text-sm font-medium text-slate-600 transition hover:text-emerald-600 focus:outline-none focus:text-emerald-600" href="#home">Home</a>
+                <a class="text-sm font-medium text-slate-600 transition hover:text-emerald-600 focus:outline-none focus:text-emerald-600" href="#tentang">Tentang</a>
+                <a class="text-sm font-medium text-slate-600 transition hover:text-emerald-600 focus:outline-none focus:text-emerald-600" href="#proyek">Proyek</a>
+                <a class="rounded-full bg-midnight px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2 active:scale-95" href="#kontak">Kontak</a>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-5 pb-4 md:hidden">
+            <div class="mx-auto flex max-w-6xl flex-col gap-1">
+                <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-400" href="#home">Home</a>
+                <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-400" href="#tentang">Tentang</a>
+                <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-400" href="#proyek">Proyek</a>
+                <a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-400" href="#kontak">Kontak</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="relative overflow-hidden bg-gradient-to-br from-midnight via-slate-900 to-emerald-950 text-white">
+            <div class="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-emerald-400/10 blur-3xl" aria-hidden="true"></div>
+            <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 sm:py-20 lg:grid-cols-2 lg:gap-16 lg:py-24">
+                <div class="text-center lg:text-left">
+                    <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-mint">
+                        <span class="h-2 w-2 rounded-full bg-mint"></span> PORTOFOLIO 2026
+                    </p>
+                    <p class="text-lg font-medium text-slate-300">Halo, saya</p>
+                    <h1 class="mt-2 text-5xl font-black tracking-tight sm:text-6xl lg:text-7xl">Harun<span class="text-mint">.</span></h1>
+                    <p class="mt-4 text-lg font-semibold text-mint sm:text-xl">Front-End Developer <span class="text-white/50">|</span> UI Designer</p>
+                    <p class="mx-auto mt-5 max-w-xl leading-7 text-slate-300 lg:mx-0">Saya membuat tampilan web yang menarik, mudah digunakan, dan nyaman diakses di berbagai perangkat.</p>
+                    <div class="mt-8 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row lg:justify-start">
+                        <a href="#proyek" class="rounded-xl bg-mint px-6 py-3 text-center font-bold text-midnight transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-midnight active:scale-95">Lihat Proyek</a>
+                        <a href="#kontak" class="rounded-xl border border-white/20 px-6 py-3 text-center font-bold text-white transition hover:border-mint hover:text-mint focus:outline-none focus:ring-2 focus:ring-mint active:scale-95">Hubungi Saya</a>
+                    </div>
+                </div>
+                <div class="mx-auto w-full max-w-sm">
+                    <div class="relative rounded-[2rem] bg-gradient-to-br from-emerald-300 via-teal-400 to-cyan-600 p-3 shadow-2xl shadow-emerald-950/40">
+                        <div class="flex min-h-[310px] items-center justify-center rounded-[1.5rem] border border-white/30 bg-midnight/10 sm:min-h-[360px]" aria-label="Foto profil placeholder dengan inisial H">
+                            <span class="select-none text-9xl font-black tracking-tighter text-white/90">H</span>
+                        </div>
+                        <div class="absolute -bottom-5 -left-5 rounded-2xl bg-white px-5 py-3 text-midnight shadow-xl">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Fokus saya</p>
+                            <p class="mt-1 font-bold">Desain &amp; Web</p>
+                        </div>
+                        <div class="absolute -right-4 top-8 rounded-xl bg-midnight px-4 py-3 shadow-lg">
+                            <p class="text-xs text-slate-300">Selalu belajar</p>
+                            <p class="font-bold text-mint">Ide jadi nyata</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="scroll-mt-20 py-20 sm:py-24">
+            <div class="mx-auto max-w-6xl px-5">
+                <div class="mb-10 text-center">
+                    <p class="text-sm font-bold uppercase tracking-[0.2em] text-emerald-700">Kenali saya</p>
+                    <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-midnight sm:text-4xl">Tentang Saya</h2>
+                    <p class="mx-auto mt-3 max-w-xl text-slate-500">Sedikit cerita tentang diri saya dan hal-hal yang saya sukai.</p>
+                </div>
+                <div class="grid gap-6 md:grid-cols-2">
+                    <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
+                        <h3 class="mb-4 text-xl font-bold text-midnight">Halo, saya Harun</h3>
+                        <div class="space-y-4 leading-7 text-slate-600">
+                        <p>Perkenalkan, nama saya Harun. Saya merupakan mahasiswa Program Studi Sistem Informasi di Universitas Ahmad Dahlan, Fakultas Sains dan Teknologi. Saya memiliki ketertarikan dalam bidang teknologi informasi, khususnya pengembangan website, pengelolaan database, dan sistem informasi. Saya senang mempelajari hal-hal baru, mengembangkan kemampuan, serta mencoba berbagai pengalaman di bidang teknologi.</p>
+                        <p>Saat ini saya terus mengembangkan kemampuan di bidang front-end development dan desain UI. Saya percaya detail kecil, aksesibilitas, dan pengalaman pengguna yang baik dapat membuat sebuah produk terasa lebih berarti.</p>
+                        </div>
+                    </div>
+                    <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
+                        <h3 class="mb-2 text-xl font-bold text-midnight">Keahlian</h3>
+                        <p class="mb-5 text-sm text-slate-500">Teknologi yang sedang saya pelajari dan gunakan:</p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">HTML</span>
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">CSS</span>
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">JavaScript</span>
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">Tailwind CSS</span>
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">React</span>
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">Figma</span>
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">Git</span>
+                            <span class="rounded-lg bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-800">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyek" class="scroll-mt-20 bg-white py-20 sm:py-24">
+            <div class="mx-auto max-w-6xl px-5">
+                <div class="mb-10 text-center">
+                    <p class="text-sm font-bold uppercase tracking-[0.2em] text-emerald-700">Karya pilihan</p>
+                    <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-midnight sm:text-4xl">Proyek Terbaru</h2>
+                    <p class="mx-auto mt-3 max-w-xl text-slate-500">Beberapa proyek yang saya buat untuk berlatih dan menciptakan solusi digital.</p>
+                </div>
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <article class="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+                        <div class="h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                                alt="Rak buku di ruang baca yang nyaman" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6 sm:p-7">
+                            <p class="text-xs font-bold uppercase tracking-widest text-emerald-600">Website</p>
+                            <h3 class="mt-2 text-xl font-bold text-midnight">Ruang Baca</h3>
+                            <p class="mt-3 leading-6 text-slate-600">Landing page untuk komunitas membaca dengan katalog buku dan informasi acara.</p>
+                            <a href="#kontak" class="mt-5 inline-flex items-center gap-2 font-bold text-emerald-700 transition group-hover:gap-3 hover:text-emerald-900 focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                                Lihat Detail <span aria-hidden="true">&rarr;</span>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+                        <div class="h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                                alt="Tim bekerja bersama menggunakan laptop" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6 sm:p-7">
+                            <p class="text-xs font-bold uppercase tracking-widest text-violet-600">Dashboard</p>
+                            <h3 class="mt-2 text-xl font-bold text-midnight">TaskFlow</h3>
+                            <p class="mt-3 leading-6 text-slate-600">Dashboard pengelolaan tugas yang membantu tim melihat progres pekerjaan.</p>
+                            <a href="#kontak" class="mt-5 inline-flex items-center gap-2 font-bold text-emerald-700 transition group-hover:gap-3 hover:text-emerald-900 focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                                Lihat Detail <span aria-hidden="true">&rarr;</span>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+                        <div class="h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                                alt="Secangkir kopi yang disajikan di kedai" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-6 sm:p-7">
+                            <p class="text-xs font-bold uppercase tracking-widest text-orange-600">E-commerce</p>
+                            <h3 class="mt-2 text-xl font-bold text-midnight">Kopi Sudut</h3>
+                            <p class="mt-3 leading-6 text-slate-600">Konsep toko online sederhana untuk menampilkan produk kopi lokal.</p>
+                            <a href="#kontak" class="mt-5 inline-flex items-center gap-2 font-bold text-emerald-700 transition group-hover:gap-3 hover:text-emerald-900 focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                                Lihat Detail <span aria-hidden="true">&rarr;</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="kontak" class="scroll-mt-20 bg-midnight text-slate-300">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 lg:grid-cols-3">
+            <div>
+                <a href="#home" class="text-xl font-extrabold tracking-tight text-white">harun<span class="text-mint">.</span></a>
+                <p class="mt-4 max-w-xs leading-6 text-slate-400">Mari berkolaborasi dan membuat sesuatu yang bermanfaat bersama.</p>
+                <a href="mailto:halo@example.com" class="mt-4 inline-block text-sm font-semibold text-mint hover:text-white focus:outline-none focus:ring-2 focus:ring-mint">halo@example.com</a>
+            </div>
+            <div>
+                <h2 class="font-bold text-white">Navigasi</h2>
+                <ul class="mt-4 space-y-3 text-sm">
+                    <li><a class="transition hover:text-mint focus:outline-none focus:text-mint" href="#home">Home</a></li>
+                    <li><a class="transition hover:text-mint focus:outline-none focus:text-mint" href="#tentang">Tentang</a></li>
+                    <li><a class="transition hover:text-mint focus:outline-none focus:text-mint" href="#proyek">Proyek</a></li>
+                    <li><a class="transition hover:text-mint focus:outline-none focus:text-mint" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="font-bold text-white">Temukan saya</h2>
+                <p class="mt-4 text-sm leading-6 text-slate-400">Ikuti aktivitas dan karya terbaru saya di media sosial.</p>
+                <div class="mt-4 flex gap-3">
+                    <a href="https://www.tiktok.com/" aria-label="TikTok" class="rounded-lg border border-slate-700 bg-black p-2.5 text-white transition hover:border-mint focus:outline-none focus:ring-2 focus:ring-mint">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="#25F4EE" d="M12.2 3h3.1c.2 1.8 1.2 3.4 3 4.1v3.2c-1.2-.1-2.3-.5-3.2-1.1v5.4a6.1 6.1 0 1 1-6.1-6.1c.4 0 .8 0 1.2.1v3.3a2.8 2.8 0 1 0 1.9 2.7V3z"/>
+                            <path fill="#FE2C55" d="M10.8 4.1v3.4c-.5-.1-1-.2-1.5-.2a6.1 6.1 0 1 0 6.1 6.1V8c.9.7 2 1.1 3.2 1.2V6c-1.8-.7-2.8-2.3-3-4.1h-3.1v11.6a2.8 2.8 0 1 1-1.9-2.7V7.5c-1.3-.4-2.7-.5-4-.1V4.1h4.2z" transform="translate(1 1)"/>
+                            <path fill="#fff" d="M12.2 3h3.1c.2 1.8 1.2 3.4 3 4.1v3.2c-1.2-.1-2.3-.5-3.2-1.1v5.4a6.1 6.1 0 1 1-6.1-6.1c.4 0 .8 0 1.2.1v3.3a2.8 2.8 0 1 0 1.9 2.7V3z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/" aria-label="Instagram" class="rounded-lg border border-transparent bg-gradient-to-br from-[#833AB4] via-[#C13584] to-[#F77737] p-2.5 text-white transition hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-mint">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a href="https://www.whatsapp.com/" aria-label="WhatsApp" class="rounded-lg border border-[#25D366] bg-[#25D366] p-2.5 text-white transition hover:bg-[#1DA851] focus:outline-none focus:ring-2 focus:ring-mint">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.49 15l-1.4 5.11 5.23-1.37A9.95 9.95 0 1 0 12.04 2Zm0 18.08a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.1.81.83-3.02-.2-.31a8.14 8.14 0 1 1 6.9 3.83Zm4.47-6.1c-.25-.13-1.47-.73-1.7-.81-.23-.08-.39-.13-.55.13-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.71-.14-.25-.02-.39.11-.52.12-.12.25-.29.38-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.07-.13-.56-1.35-.77-1.85-.2-.48-.4-.41-.55-.42l-.46-.01a.9.9 0 0 0-.65.3c-.22.25-.85.83-.85 2.03 0 1.2.87 2.36.99 2.52.12.17 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.1.16 1.51.1.46-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29Z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 px-5 py-5 text-center text-xs text-slate-500">
+            &copy; 2026 Harun. Dibuat dengan Tailwind CSS.
+        </div>
+    </footer>
+
+    <script>
+        const menuButton = document.getElementById("menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuButton.addEventListener("click", function () {
+            const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+            menuButton.setAttribute("aria-expanded", String(!isExpanded));
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        mobileMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                mobileMenu.classList.add("hidden");
+                menuButton.setAttribute("aria-expanded", "false");
+            });
+        });
+    </script>
+</body>
+</html>
